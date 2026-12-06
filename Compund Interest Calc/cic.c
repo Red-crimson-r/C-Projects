@@ -9,6 +9,7 @@ int main() {
     int timesCompounded = 0;
     double total = 0.0;
 
+    // Ask for information
     printf("-- Compound Interest Calculator --\n");
 
     printf("Enter the principal (P): ");
@@ -21,8 +22,13 @@ int main() {
     printf("Enter the number of years : ");
     scanf("%d", &years);
 
-    printf("Enter number of times compounded per year : ");
+    printf("Enter number of times compounded per years : ");
     scanf("%d", &timesCompounded);
+
+    // Calculate the total
+    total = principal * pow(1 + rate / timesCompounded, timesCompounded * years);
+
+    printf("After %d years, the total will be $%.2lf", years, total);
 
     return 0;
 }
